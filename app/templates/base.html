@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href={% static 'css/base.css' %}>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="{% static 'css/theme_switch.css' %}">
+    <title>SMART ALGO</title>
+  </head>
+  <body>
+    <div class="container">
+        <!-- From Uiverse.io by satyamchaudharydev --> 
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+        {% block content %} {% endblock content %}
+    </div>
+    <div class="navigation">
+        <ul>
+            <li class="list" data-active="0">
+                <a href="{% url 'statergy' %}" class="nav-link">
+                    <span class="icon">
+                        <i class='bx bx-stats'></i>
+                    </span>
+                    <span class="label">Statergy</span>
+                </a>
+            </li>
+            <li class="list" data-active="1">
+                <a href="{% url 'home' %}" class="nav-link">
+                    <span class="icon">
+                        <i class='bx bx-home'></i>
+                    </span>
+                    <span class="label">Home</span>
+                </a>
+            </li>
+            <li class="list" data-active="2">
+                <a href="{% url 'user' %}" class="nav-link">
+                    <span class="icon">
+                        <i class='bx bx-user-pin'></i>
+                    </span>
+                    <span class="label">Profile</span>
+                </a>
+            </li>
+            <div class="active-tab"></div>
+        </ul>
+    </div>
+    <script src={% static 'java/nav.js' %}></script>
+    <script src={% static 'java/theme.js' %}></script>
+    <script src={% static 'java/feature.js' %}></script>
+
+  </body>
+</html>

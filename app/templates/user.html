@@ -1,0 +1,243 @@
+{% extends "base.html" %}
+{% load static %} 
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/feature-popup.css' %}" />
+<link rel="stylesheet" href="{% static 'css/user.css' %}" />
+<div class="user">
+  <div class="title">{{title}}</div>
+  <div class="profile">
+    <div class="profile-img"></div>
+    <div class="profile-name">John Doe</div>
+    <div class="profile-id">
+        <span>id : 13072005</span>
+    </div>
+    <div class="sub">
+        <div class="plan" id="popup">
+            <div class="overlay" onclick="togglePopup()"></div>
+            <div class="content">
+                <div class="close-btn" onclick="togglePopup()">&times;</div>
+                <form class="form">
+                    <div class="banner"></div>
+                    <label class="title">Get New customers faster</label>
+                    <p class="description">Grow your customer base with our tools, you can reach a much bigger and better fan community. Go PRO now! </p>
+                    <div class="tab-container">
+                      <button class="tab tab--1">Monthly</button>
+                      <button class="tab tab--2">Annual</button>
+                      <div class="indicator"></div>
+                    </div>
+                
+                    <div class="benefits">
+                      <span>What we offer</span>
+                      <ul>
+                        <li>
+                          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16" height="16" width="16">
+                            <rect fill="black" rx="8" height="16" width="16"></rect>
+                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" stroke="white" d="M5 8.5L7.5 10.5L11 6"></path>
+                          </svg>
+                          <span>Grow your customer with our social network tools</span>
+                        </li>
+                        <li>
+                          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16" height="16" width="16">
+                            <rect fill="black" rx="8" height="16" width="16"></rect>
+                            <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" stroke="white" d="M5 8.5L7.5 10.5L11 6"></path>
+                          </svg>
+                          <span>Use E-mail automations to promote your products.</span>
+                        </li>
+                      </ul>
+                    </div>
+                
+                    <div class="modal--footer">
+                      <label class="price"><sup>$</sup>9<sub>/mo</sub></label>
+                      <button class="upgrade-btn">Upgrade to PRO</button>
+                    </div>
+                  </form>
+            </div>
+        </div>
+        <button class="Btn" onclick="togglePopup()">
+           subscription
+          </button>
+    </div>
+  </div>
+  <div class="features">
+    <button class="feature"  data-modal-target="#modal-history" >
+      <div class="feature-details">
+        <div class="icon">
+          <i class='bx bx-history'></i>
+        </div>
+        <div class="feature-name">
+          purchase history
+        </div>
+      </div>
+      <div class="arrow">
+        <i class='bx bx-chevron-right' ></i>
+      </div>
+    </button>
+    <div class="modal" id="modal-history">
+      <div class="modal-header">
+        <div class="title" id="transation-history">Transaction history</div>
+        <button data-close-button class="close-button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <table>
+          <thead>
+            <tr>
+              <th style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Plan</th>
+              <th style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">amount</th>
+              <th style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">start date</th>
+              <th style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">end date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 1 Col 1</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 1 Col 2</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 1 Col 3</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 1 Col 4</td>
+            </tr>
+            <tr>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 2 Col 1</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 2 Col 2</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 2 Col 3</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 2 Col 4</td>
+            </tr>
+            <tr>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 3 Col 1</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 3 Col 2</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 3 Col 3</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 3 Col 4</td>
+            </tr>
+            <tr>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 4 Col 1</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 4 Col 2</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 4 Col 3</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 4 Col 4</td>
+            </tr>
+            <tr>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 5 Col 1</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 5 Col 2</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 5 Col 3</td>
+              <td style="border: 1px solid #ddd; padding: 8px; font-size: var(--text-size-sm);">Row 5 Col 4</td>
+            </tr>
+          </tbody>
+        </table>
+        <button class="download-btn" style="float: right; margin-top: 10px;">Download</button>
+      </div>
+    </div>
+    <div id="overlay"></div>
+    <button class="feature"  data-modal-target="#modal-support">
+      <div class="feature-details">
+        <div class="icon">
+          <i class='bx bx-support' ></i>
+        </div>
+        <div class="feature-name">
+          help and support
+        </div>
+      </div>
+      <div class="arrow">
+        <i class='bx bx-chevron-right' ></i>
+      </div>
+    </button>
+    <div class="modal" id="modal-support">
+      <div class="modal-header">
+        <div class="title" id = "support">help and support</div>
+        <button data-close-button class="close-button">&times;</button>
+      </div>
+      <div class="modal-body">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse quod alias ut illo doloremque eum ipsum obcaecati distinctio debitis reiciendis quae quia soluta totam doloribus quos nesciunt necessitatibus, consectetur quisquam accusamus ex, dolorum, dicta vel? Nostrum voluptatem totam, molestiae rem at ad autem dolor ex aperiam. Amet assumenda eos architecto, dolor placeat deserunt voluptatibus tenetur sint officiis perferendis atque! Voluptatem maxime eius eum dolorem dolor exercitationem quis iusto totam! Repudiandae nobis nesciunt sequi iure! Eligendi, eius libero. Ex, repellat sapiente!
+      </div>
+    </div>
+    <div id="overlay"></div>
+    <button class="feature"  data-modal-target="#modal-refer-friend">
+      <div class="feature-details">
+        <div class="icon">
+          <i class='bx bx-user-plus' ></i>
+        </div>
+        <div class="feature-name">
+          refer a friend
+        </div>
+      </div>
+      <div class="arrow">
+        <i class='bx bx-chevron-right' ></i>
+      </div>
+    </button>
+    <div class="modal" id="modal-refer-friend">
+      <div class="modal-header">
+        <div class="title">Refer and earn</div>
+        <button data-close-button class="close-button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="privacy-model-icon">
+          <i class='bx bx-gift'></i>
+        </div>
+        <div class="referral-link">
+            <span id="referral-code">randomReferralCode123</span>
+            <button class="copy-btn" onclick="copyReferralCode()">Copy</button>
+        </div>
+        <p class="referral-message">Get 10% off if your friend buys the plan.</p>
+      </div>
+    </div>
+    <div id="overlay"></div>
+    <div id="overlay"></div>
+    <button class="feature"  data-modal-target="#modal-delete-account">
+      <div class="feature-details">
+        <div class="icon">
+          <i class='bx bx-log-out-circle' ></i>
+        </div>
+        <div class="feature-name">
+         delete account
+        </div>
+      </div>
+      <div class="arrow">
+        <i class='bx bx-chevron-right' ></i>
+      </div>
+    </button>
+    <div class="modal" id="modal-delete-account">
+      <div class="modal-header">
+        <div class="title"></div>
+        <button data-close-button class="close-button">&times;</button>
+      </div>
+      <div class="modal-body">
+          <div class="header">
+            <div class="image">
+              <svg
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"
+                ></path>
+              </svg>
+            </div>
+            <div class="content">
+              <span class="title">Deactivate account</span>
+              <p class="message">
+                Are you sure you want to deactivate your account? All of your data will
+                be permanently removed. This action cannot be undone.
+              </p>
+            </div>
+            <div class="actions">
+              <button type="button" class="desactivate">Deactivate</button>
+              <button type="button" class="cancel">Cancel</button>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div id="overlay"></div>
+  </div>
+  <script src="{% static 'java/copyReferral.js' %}"></script>
+  <script src="{% static "java/feature.js" %}"></script>
+  <script src="{% static 'java/sub.js' %}"></script>
+  <script>
+    window.onload = function() {
+      if (window.innerWidth > 500) {
+        window.location.href = "{% url '404' %}"; // Redirect to the home page
+      }
+    };
+  </script>
+</div>
+{% endblock content %}

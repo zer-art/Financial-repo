@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.dark-theme{ 
+    /** Base colors */
+--clr-dark-a0: #000000;
+--clr-a0: #ffffff;
+
+/** Dark theme primary colors */
+--clr-primary-a0: #8ea5ec;
+--clr-primary-a10: #9bafee;
+--clr-primary-a20: #a9b8f1;
+--clr-primary-a30: #b5c2f3;
+--clr-primary-a40: #c2ccf5;
+--clr-primary-a50: #ced6f7;
+
+/** Dark theme surface colors */
+--clr-surface-a0: #131520;
+--clr-surface-a10: #282a35;
+--clr-surface-a20: #3f414b;
+--clr-surface-a30: #585962;
+--clr-surface-a40: #71727a;
+--clr-surface-a50: #8c8d93;
+
+}
+
+.light-theme{ 
+    /** Base colors */
+--clr-a0: #000000;
+--clr-light-a0: #ffffff;
+
+/** Light theme primary colors */
+--clr-primary-a0: #8ea5ec;
+--clr-primary-a10: #8da1e0;
+--clr-primary-a20: #8d9dd3;
+--clr-primary-a30: #8b98c7;
+--clr-primary-a40: #8a94bb;
+--clr-primary-a50: #8990af;
+
+/** Light theme surface colors */
+--clr-surface-a0: #ffffff;
+--clr-surface-a10: #f0f0f0;
+--clr-surface-a20: #e1e1e1;
+--clr-surface-a30: #d3d3d3;
+--clr-surface-a40: #c5c5c5;
+--clr-surface-a50: #b6b6b6;
+
+}
+
+/* Apply smooth transition to background and text color */
+body {
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Optional: Fade effect for better transition */
+body.fade-effect {
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+

@@ -1,0 +1,256 @@
+@import url(base.css);
+
+*, *::after, *::before {
+    box-sizing: border-box;
+    border: none;
+}
+  
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: 200ms ease-in-out;
+    border-radius: var(--border-radius);
+    z-index: 10;
+    background-color: var(--card-bg-color);
+    width: 500px;
+    max-width: 80%;
+}
+  
+.modal.active {
+    transform: translate(-50%, -50%) scale(1);
+}
+  
+.modal-header {
+    padding: 10px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+  
+.modal-header .title {
+    font-size: var(--text-size-head);
+    font-weight: var(--bold);
+    color: var(--text-color);
+}
+  
+.modal-header .close-button {
+    position: absolute;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: var(--icon-color);
+    font-size: var(--text-size);
+    font-weight: var(--bold);
+    right: 20px;
+    top: 20px;
+}
+  
+.modal-body {
+  display: flex;
+  flex-direction: column;
+    padding: 10px 15px;
+    justify-content: center;
+    align-items: center;
+}
+.modal-body table { 
+  margin: 10px;
+  width: 95%;
+  border-collapse:collapse;
+  border-radius: var(--border-radius);
+}
+.modal-body button{ 
+  width: 95%;
+}
+  
+.image {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #fee2e2;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+}
+  
+.image svg {
+    color: var(--icon-color);
+    width: 1.5rem;
+    height: 1.5rem;
+}
+  
+  .content {
+    margin-top: 0.75rem;
+    text-align: center;
+  }
+  
+  .title {
+    color:var(--text-color);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+  }
+  
+  .message {
+    margin-top: 0.5rem;
+    color: #6b7280;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .actions {
+    margin: 0.75rem 1rem;
+  }
+  
+  .desactivate {
+    display: inline-flex;
+    padding: 0.5rem 1rem;
+    background-color: #dc2626;
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+    justify-content: center;
+    width: 100%;
+    border-radius: 0.375rem;
+    border-width: 1px;
+    border-color: transparent;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  }
+  
+  .cancel {
+    display: inline-flex;
+    margin-top: 0.75rem;
+    padding: 0.5rem 1rem;
+    background-color: #ffffff;
+    color: #374151;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+    justify-content: center;
+    width: 100%;
+    border-radius: 0.375rem;
+    border: 1px solid #d1d5db;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  }
+
+  .modal-header
+  .card-header {
+    display: flex;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+  }
+  #support{
+    width: 100%;
+  }
+  
+  .card-header .img-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 20px;
+    background-color: #333;
+  }
+  
+  .card-header .text-chat {
+    color: black;
+    margin: 0;
+    font-size: 20px;
+  }
+  
+
+  .modal-body
+  /* From Uiverse.io by ahmed150up */ 
+
+.card-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.messages-container {
+  padding: 15px;
+}
+
+.message-box {
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 10px;
+}
+
+.message-box.left {
+  background-color: #f1f1f1;
+  color: black;
+  font-size: 13px;
+  left: 0;
+}
+
+.message-box.right {
+  background-color: #333;
+  color: #fff;
+  font-size: 13px;
+  right: 0;
+}
+
+.message-input {
+  padding: 5px;
+  border-top: 1px solid #ccc;
+}
+
+.message-input .message-send {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  resize: none;
+}
+
+.message-input .button-send {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.message-input .button-send:hover {
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+  
+  
+  #overlay {
+    position: fixed;
+    opacity: 0;
+    transition:var(--transition-duration) ease-in-out;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:var(--card-border-color);
+    pointer-events: none;
+    z-index: 2;
+  }
+  
+  #overlay.active {
+    opacity: .6;
+    pointer-events: all;
+  }
+
+  #privacy-model-icon{ 
+    text-align: center;
+    font-size: 100px;
+    color: var(--icon-color);
+  }
+
+
+
+  
