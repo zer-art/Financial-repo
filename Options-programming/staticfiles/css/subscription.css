@@ -1,0 +1,75 @@
+@import url('variable.css');
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    color: var(--base-text-color);
+    border-radius: 13px; /* Updated to 13px */
+    padding: 20px;
+    padding-top: 50px;
+}
+.header {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    color:#FFEAEA;
+}
+.subheader {
+    color: #E3EBFC;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.image-container {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    margin: 20px 0;
+}
+
+.plan {
+    background-color: var(--sub-element-bg);
+    border-radius: 13px; /* Updated to 13px */
+    padding: 15px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+.plan-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.plan-header .plan-name {
+    color: var(--sub-text-color);
+    font-size: 20px;
+    font-weight: bold;
+}
+.plan-header .best-value {
+    background-color: #00cc66;
+    color: #ffffff;
+    border-radius: 5px; /* Updated to 13px */
+    padding: 2px 5px;
+    font-size: 12px;
+}
+.plan-details {
+    color: var(--sub-text-color);
+    margin-top: 10px;
+    font-size: 14px;
+}
+.trial-button {
+    background-color: #FFEAEA;
+    color: #CD494C;
+    border: none;
+    border-radius: 13px; /* Updated to 13px */
+    padding: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+}
+.footer {
+    font-size: 12px;
+    margin-top: 20px;
+    color: #cccccc;
+}

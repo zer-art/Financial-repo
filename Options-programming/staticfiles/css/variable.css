@@ -1,0 +1,17 @@
+/* Background colors */
+:root {
+    --background-color: #181A20;
+    --main-element-bg: #1D1F24;
+    --sub-element-bg: #E3EBFC;
+    --sub-text-color: #0D368C;
+    --secondary-elem : #343645 ;
+
+    /* Text sizes */
+    --user-name-text-size: 30px;
+    --profile-other-text-size: 14px;
+    --nav-text-size: 12px;
+
+    /* Text colors */
+    --nav-text-color: rgb(230, 230, 230);
+    --base-text-color: #E3EBFC;
+}

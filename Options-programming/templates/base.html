@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}SMART ALGO{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            if (window.innerWidth > 426) {
+                window.location.href = "/404/"; // Redirect to the 404 page
+            }
+
+            const links = document.querySelectorAll('.navigation ul li a');
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const url = this.href;
+                    document.body.style.opacity = 0;
+                    fetch(url)
+                        .then(response => response.text())
+                        .then(html => {
+                            const parser = new DOMParser();
+                            const doc = parser.parseFromString(html, 'text/html');
+                            const newContent = doc.querySelector('main').innerHTML;
+                            document.querySelector('main').innerHTML = newContent;
+                            document.body.style.opacity = 1;
+                            history.pushState(null, '', url);
+                            setActiveLink(url);
+                        });
+                });
+            });
+
+            function setActiveLink(url) {
+                links.forEach(link => {
+                    if (link.href === url) {
+                        link.parentElement.classList.add('active');
+                    } else {
+                        link.parentElement.classList.remove('active');
+                    }
+                });
+            }
+
+            // Set active class based on current URL
+            setActiveLink(window.location.href);
+        });
+    </script>
+    <main class='content'>
+        {% block content %}{% endblock %}
+    </main>
+
+    <div class="navigation">
+        <ul>
+            <li class="list">
+                <a href="{% url 'home' %}">
+                    <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                    <span class="text">Home</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="{% url 'statergies' %}">
+                    <span class="icon"><ion-icon name="bar-chart-outline"></ion-icon></span>
+                    <span class="text">statergies</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="{% url 'chatbot' %}">
+                    <span class="icon"><ion-icon name="chatbox-outline"></ion-icon></span>
+                    <span class="text">chatbot</span>
+                </a>
+            </li>
+            <li class="list">
+                <a href="{% url "subscription" %}">
+                    <span class="icon"><ion-icon name="calendar-outline"></ion-icon></span>
+                    <span class="text">subscription</span>
+                </a>
+            </li>
+            <div class="indicator"></div>
+        </ul>
+    </div>
+
+</body>
+</html>
+
+
+

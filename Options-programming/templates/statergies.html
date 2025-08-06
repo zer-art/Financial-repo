@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Statergies - SMART ALGO{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/statergy.css' %}">
+<div class="subscription_top">
+    <div class="profile_pic">
+        <img src="" onerror="this.src='{% static 'images/person-outline.svg' %}'" alt="profile_pic">
+    </div>
+    <div class="searchbar">
+        <input type="text" placeholder= "Search" class="search">
+    </div>
+    <div class="notification">
+        <span >
+            <ion-icon name="notifications-outline"></ion-icon>
+        </span>
+        
+    </div>
+</div>
+<div class="statergy">
+    <div class="image-container">
+        <img src="{% static "images/statergy.png" %}" alt="image">
+    </div>
+    <div class="details">
+        <h2>Mobile Recharge Offer</h2>
+    <p>Use Code FIRST20</p>
+    <p>Get 20 % Instant cashback upto Rs 50 on your first mobile recharge. T&C apply</p>
+    </div>
+    
+</div>
+
+<div class="statergy">
+    <div class="image-container">
+        <img src="" alt="image">
+    </div>
+    <div class="details">
+        <h2>Mobile Recharge Offer</h2>
+    <p>Use Code FIRST20</p>
+    <p>Get 20 % Instant cashback upto Rs 50 on your first mobile recharge. T&C apply</p>
+    </div>
+    
+</div>
+<div class="statergy">
+    <div class="image-container">
+        <img src="" alt="image">
+    </div>
+    <div class="details">
+        <h2>Mobile Recharge Offer</h2>
+    <p>Use Code FIRST20</p>
+    <p>Get 20 % Instant cashback upto Rs 50 on your first mobile recharge. T&C apply</p>
+    </div>
+    
+</div>
+{% endblock %}

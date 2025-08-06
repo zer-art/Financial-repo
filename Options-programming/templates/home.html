@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home - SMART ALGO{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+<div class="subscription_top">
+    <div class="profile_pic">
+        <img src="" onerror="this.src='{% static 'images/person-outline.svg' %}'" alt="profile_pic">
+    </div>
+    <h1> SMART ALGO</h1>
+    <div class="notification">
+        <span >
+            <ion-icon name="notifications-outline"></ion-icon>
+        </span>
+        
+    </div>
+</div>
+<div class="container">      
+    <div class= 'overview' >
+        <div class ='equity'>
+            <h3>Equity</h3>
+            <div class="dropdown">
+                <button class="dropbtn">Timeframe</button>
+                <div class="dropdown-content">
+                  <a href="#">daily</a>
+                  <a href="#">weakly</a>
+                  <a href="#">monthly</a>
+                </div>
+              </div>
+        </div>
+        <div class ='results'>
+            <div class="res">
+                <h1>winrate</h1>
+                <p>90%</p>
+            </div>           
+            <div class="res">
+                <h1>total trades</h1>
+                <p>100</p>
+            </div>
+        </div>
+        <div class="signals">
+            <h3>Signals</h3>
+            <div class="signal">
+                <div class="signal_img">
+                    <img src="{% static 'images/signal_placeholder.png' %}" alt="signal image">
+                </div>
+                <div class="signal_info">
+                    <h4>signal name</h4>
+                    <p>signal description</p>
+                </div>
+            </div>
+            <div class="signal">
+                <div class="signal_img">
+                    <img src="{% static 'images/signal_placeholder.png' %}" alt="signal image">
+                </div>
+                <div class="signal_info">
+                    <h4>signal name</h4>
+                    <p>signal description</p>
+                </div>
+            </div>
+            <div class="signal">
+                <div class="signal_img">
+                    <img src="{% static 'images/signal_placeholder.png' %}" alt="signal image">
+                </div>
+                <div class="signal_info">
+                    <h4>signal name</h4>
+                    <p>signal description</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

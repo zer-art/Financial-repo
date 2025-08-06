@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Subscription - SMART ALGO{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/subscription.css' %}">
+<div class="container">
+    <div class="header">
+        Get Premium
+    </div>
+    <div class="subheader">
+        Unlock all the power of this mobile tool and enjoy digital experience like never before!
+    </div>
+    <div class="image-container">
+<img alt="Illustration of a box with a percentage sign and decorative elements" src="{% static 'images/image 1.png' %}"/>
+    </div>
+    <div class="plan">
+        <div class="plan-header">
+            <div class="plan-name">
+                Annual
+            </div>
+            <div class="best-value">
+                Best Value
+            </div>
+        </div>
+        <div class="plan-details">
+            First 30 days free - Then $999/Year
+        </div>
+    </div>
+    <div class="plan">
+        <div class="plan-header">
+            <div class="plan-name">
+                Monthly
+            </div>
+        </div>
+        <div class="plan-details">
+            First 7 days free - Then $99/Month
+        </div>
+    </div>
+    <button class="trial-button">
+        Start 7-day free trial
+    </button>
+    <div class="footer">
+        By placing this order, you agree to the Terms of Service and Privacy Policy. Subscription automatically renews unless auto-renew is turned off at least 24-hours before the end of the current period.
+    </div>
+</div>
+{% endblock %}
